@@ -1,0 +1,6 @@
+- `touch a.txt`: crea archivo vacío; si existe solo actualiza el timestamp. Acepta varios y rutas (`touch documents/x.txt`).
+- `cat`: imprime todo el archivo (no sirve con carpetas → "Is a directory"). `head`/`tail`: primeras/últimas 10 líneas; `-n 5` para elegir. `less`: visor con scroll, salir con `q`. `tail -f` sigue un log en vivo.
+- `cp origen destino`: copia; `-r` para carpetas; `-i` pide confirmación (sin ella sobrescribe).
+- `mv origen destino`: mueve o renombra; no deja original; no necesita `-r` (no existe).
+- `rm`: borra sin papelera; `-r` carpetas; `-i` confirma; `-f` fuerza (cuidado con `rm -rf`).
+- Patrón: `-r` recursivo e `-i` interactivo significan lo mismo en cp/mv/rm. `comando --help` muestra opciones.
